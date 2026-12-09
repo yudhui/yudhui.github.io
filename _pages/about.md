@@ -6,24 +6,25 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a Ph.D. candidate in the computer security research team [GoSec](https://gosec.sjtu.edu.cn/) in the CS department, Shanghai Jiao Tong University, advised by Prof. [Yuanyuan Zhang](http://yyjess.com/). I was a CTFer of 0ops. 
-
-My research interests include Software and System Security, Fuzzing, and TEE. I graduated from Lanzhou University in 2020 with a B.S. in Computer Science.
+I received my Ph.D. degree in 2026 from Shanghai Jiao Tong University. I was a CTFer of 0ops. My research interests include Software and System Security, AI Agent Security.
 
 
 
 Research Interests
 ======
-Software and system security, Fuzzing, and TEE.
+Software and System security, AI Agent Security.
 
-Education
+<!-- Education
 ======
 * Ph.D. Department of Computer Science and Engineering, Shanghai Jiao Tong University, 2026 (expected)
 * M.S. School of Cyber Science and Engineering, Shanghai Jiao Tong University, 2022
-* B.S. School of Information Science and Engineering, Lanzhou University, 2020
+* B.S. School of Information Science and Engineering, Lanzhou University, 2020 -->
 
 Publications
 ======
+* [Reducing the TCB of SGX-Oriented LibOSes at Runtime.]()
+  **Donghui Yu**, Dahan Pan, Fengwei Zhang, Haoran Fang, Ya Fang, Yuanyuan Zhang.
+  *Proceedings of the ACM on Software Engineering, Volume 3, Issue FSE (FSE 2026)*
 
 * [Pay Your Attention on Lib! Android Third-Party Library Detection via Feature Language Model.]()
   Dahan Pan, Yi Xu, Runhan Feng, **Donghui Yu**, Jiawen Chen, Ya Fang, Yuanyuan Zhang.
