@@ -23,10 +23,12 @@ Software and System security, AI Agent Security.
 Publications
 ======
 * [Reducing the TCB of SGX-Oriented LibOSes at Runtime.]()
+
   **Donghui Yu**, Dahan Pan, Fengwei Zhang, Haoran Fang, Ya Fang, Yuanyuan Zhang.
   *Proceedings of the ACM on Software Engineering, Volume 3, Issue FSE (FSE 2026)*
 
 * [Pay Your Attention on Lib! Android Third-Party Library Detection via Feature Language Model.]()
+
   Dahan Pan, Yi Xu, Runhan Feng, **Donghui Yu**, Jiawen Chen, Ya Fang, Yuanyuan Zhang.
   *IEEE International Conference on Software Analysis, Evolution, and Reengineering (SANER 2025)*
 
